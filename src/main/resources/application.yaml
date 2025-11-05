@@ -4,9 +4,9 @@ spring:
   main:
     allow-bean-definition-overriding: true
   datasource:
-    url: jdbc:mysql://10.1.62.104:3306/adp_file
+    url: jdbc:mysql://10.1.16.11:3306/test_file
     username: root
-    password: 1qaz@WSX
+    password: 1234!@#$
     driver-class-name: com.mysql.cj.jdbc.Driver
 #  main:
 #    allow-bean-definition-overriding: true
